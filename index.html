@@ -525,7 +525,7 @@ const CONFIG = {
   ],
 
   /* 壁　color＝色で決める／scene＝自分の絵／pattern＝自分の柄 */
-  wall:     { type:"scene", file:"wall.png", left:1, right:1, dark:false },
+  wall:     { type:"scene", file:"wall01.png", left:1, right:1, dark:false },
   /* 合同展のロビーのURL。空ならひとりの展示です */
   lobby: "https://lina-ai-works.github.io/christmas-2026/lobby.html",
   /* GA4の測定ID。空なら何も計測しません */
@@ -541,13 +541,13 @@ const CONFIG = {
 };
 
 const ROOMS = [
-  { name:"森の小さなお友達", jp:"", color:"", wall:"wall01", dark:false, works:[
+  { name:"森の小さなお友達", jp:"", color:"wall01", wall:"wall01", dark:false, works:[
       { file:"art01.png", title:"苺色のクリスマス", caption:"A Strawberry Christmas" },
       { file:"art02.png", title:"聖夜の秘密のお茶会", caption:"A Secret Christmas Tea Party" },
       { file:"art03.png", title:"雪の宝石箱", caption:"A Snowy Treasure Box" },
       { file:"art04.png", title:"星に願いを結んで", caption:"Tying Wishes to a Star" }
   ]},
-  { name:"恋のビビットカラー♡", jp:"", color:"", wall:"wall02", dark:false, works:[
+  { name:"恋のビビットカラー♡", jp:"", color:"wall02", wall:"wall02", dark:false, works:[
       { file:"art05.png", title:"クリスマスの小さな願い", caption:"A Christmas Wish" },
       { file:"art06.png", title:"甘い秘密をふたりじめ", caption:"Our Sweet Little Secret" },
       { file:"art07.png", title:"しあわせ はんぶんこ", caption:"Happiness Is for Sharing" },
